@@ -138,9 +138,10 @@ def page_home() -> None:
     st.title("Generation automatique de legende")
     st.write(
         "Cette interface permet a un operateur de charger une image, "
-        "d'appeler l'API securisee, puis de recuperer une legende generee."
+        "d'appeler l'API securisée, puis de recuperer une legende generée."
     )
-
+    st.write("ce modèle est en phase de test et a été entrainé sur un petit jeu de données"
+             " il peut donc générer des erreurs de légende")
     st.subheader("Parcours")
     st.markdown(
         """
